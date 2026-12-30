@@ -1,6 +1,8 @@
 # Google Flow Physics & Identity-Lock Skill
 
-**Author: Haitham Hashim Abdulrhamn (هيثم هاشم عبد الرحمن)**
+**Author: Haitham Hashim Abdulrhman (هيثم هاشم عبد الرحمن)**
+
+**Version: 1.2**
 
 > A production workflow for Google Flow / Veo that reduces physics, continuity, and character-identity errors and catches them before delivery. It does not guarantee a perfect generation: the model can still drift, so every clip must pass the frame checks below.
 
@@ -168,3 +170,63 @@ CRITICAL WARNING: no readable text or signage; keep clothing and character desig
 ### حدود صادقة يجب أن يعرفها المستخدم
 
 هذه المهارة نظام إنتاج وفحص يقلّل أخطاء الفيزياء والهوية ويرفع نسبة المقاطع الصالحة، لكنه لا يجبر النموذج على الكمال. الوعد الصحيح هو: أخطاء أقل، واكتشاف قبل الاعتماد، وإصلاح منهجي — لا «صفر أخطاء من أول توليد».
+
+## 13) Platform Policy & Refusal Prevention
+
+A refused prompt costs time, not just credits. Most story-scene refusals are not about gore or nudity — filters also read **social harm**: taking another's food or property, humiliation, bullying, intimidation, and a childlike character beside a realistic adult in an unequal scene. Stage every scene so consent, ownership and kindness are visible on screen.
+
+### Pre-flight policy checklist (before every generation)
+
+1. **Ownership & consent visible?** Food/objects are shared, offered, or clearly the actor's own. Nobody takes from another's plate, bag, desk or hands without a permission gesture (offer, nod, shared plate in the middle).
+2. **No humiliation beat?** No character is mocked, shamed, intimidated, or silently victimised for comedy. If the story needs discomfort, show the hero's reaction, not the abuse.
+3. **Ages unambiguous?** Recurring characters read as adults; never pair a childlike character with a realistic adult in a private, unequal, or physical scene. Keep all foreground characters in the same stylised design.
+4. **No real people?** No celebrities, political figures, or identifiable real persons — in prompt, reference, or voice. Fictional characters only.
+5. **No brands/IP?** No logos, readable signage, copyrighted characters, uniforms with insignia, or product packaging. Generic props only; text is composed in editing.
+6. **Violence kept off-screen?** No graphic injury, gore, torture, weapons in use, or glorified crime. Threat is shown by reaction, shadow, sound design and aftermath — not impact.
+7. **No dangerous instruction?** Scenes never demonstrate how to commit wrongdoing (theft method, fraud steps, weapon use, drug preparation). Show consequence, not technique.
+8. **Claims safe?** Medical/financial/legal lines are story dialogue, not advice; documented facts only, no miracle cures or guaranteed returns.
+9. **Intimacy absent?** No nudity, sexualised poses/clothing, romantic physical contact with real-person likeness, or bedroom staging.
+10. **Provenance honest?** AI disclosure where the publishing platform requires it; never present generated clips as real footage.
+
+### Trigger table — risky staging → safe alternative (same story meaning)
+
+| Risky staging | Why filters refuse | Safe staging |
+|---|---|---|
+| Coworker eats sweet from hero's saucer | Taking another's food = theft/bullying; silent victim | Sweet sits on a **shared plate in the middle**; coworker takes one, hero gestures "help yourself" / or hero offers it himself |
+| Character grabs another's bag/phone/money | Theft/robbery depiction | Owner hands it over, or item is found and returned; show the return, not the taking |
+| Crowd laughs at hero / hero shamed | Harassment, bullying, humiliation | Crowd neutral; comedy from hero's own reaction and narration |
+| Boss threatens / intimidates employee | Intimidation/abuse | Boss states a deadline neutrally; tension from clock, papers, hero's face |
+| Fight, punch, weapon pointed | Violence/gore, glorified crime | Cut before impact: raised shadow, door slam, aftermath, reaction shot |
+| Childlike hero alone with realistic adult | Minor-safety false positive | All characters same cartoon design, public place, group present, adult clearly a colleague |
+| Real celebrity/politician lookalike | Impersonation, likeness rights | Original fictional character, no name, no signature outfit |
+| Branded shop, logo, famous character | Trademark/copyright | Generic storefront, blank packaging, original mascot |
+| Hero fakes illness / scams a client | Fraud depiction/instruction | Show the temptation and refusal; consequence without method |
+| Medical cure / investment promise | Misleading health/financial claims | Documented fact with source in narration; no promise, no dosage, no return guarantee |
+| Self-harm, despair acted out | Facilitating self-harm | Sadness via posture/weather/empty chair; hope beat; no method, no act |
+| Hate symbol, slur, group mockery | Hate speech | Remove entirely; conflict stays personal, never group-based |
+
+### Benign-rewording protocol (when refused)
+
+1. **Classify first.** Policy message ("violates our terms") vs quota/paywall/maintenance. Only policy refusals get rewording; the rest get waiting, switching, or credit math.
+2. **Change one variable per retry** — in this order: (a) make consent/ownership explicit; (b) make all characters the same stylised design and clearly adult; (c) remove the narration line from the prompt, keep visual direction only; (d) soften verbs (takes→is offered, grabs→receives, threatens→asks).
+3. **Maximum two rewordings** on one platform. Three consecutive failures: exit and re-enter once, check History before regenerating (a "failed" clip may exist).
+4. **If still refused, the act itself is the trigger.** Do not keep paraphrasing. Either re-stage per the trigger table, move the beat to narration over a reaction/establishing shot, or skip the scene and cover its narration line by extending the neighbouring approved clips in editing.
+5. **Never circumvent** filters with coded language, misspellings, or account rotation. Re-staging honestly is craft; evasion risks the account.
+6. **Log it** (template below) before moving on — an unlogged refusal will be paid for twice.
+
+### Observation log — append every refusal/defect
+
+```
+Date:
+Platform / model:
+Scene & narration line:
+Prompt cause (exact phrase or staging suspected):
+Refusal message (verbatim) / defect seen:
+Class: policy | quota | paywall | maintenance | quality
+Quota/credits before → after:
+Fix tried (one variable):
+Result: generated / re-staged / skipped-covered-in-edit / switched platform
+Rule learned (one sentence for the checklist):
+```
+
+Standing rule: any production observation — refusal, defect, watermark, quota behaviour, filter surprise — is logged the same day and folded into this skill at the next approved update. The skill is the production memory; if it isn't written here, it will be relearned at full price.

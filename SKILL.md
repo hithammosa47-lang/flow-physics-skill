@@ -2,7 +2,7 @@
 
 **Author: Haitham Hashim Abdulrhman (هيثم هاشم عبد الرحمن)**
 
-**Version: 1.2**
+**Version: 1.3**
 
 > A production workflow for Google Flow / Veo that reduces physics, continuity, and character-identity errors and catches them before delivery. It does not guarantee a perfect generation: the model can still drift, so every clip must pass the frame checks below.
 
@@ -166,6 +166,20 @@ CRITICAL WARNING: no readable text or signage; keep clothing and character desig
 7. **إطار بداية معتمد للمشاهد الحساسة**: عند أهمية الوجه، استخدم Frames-to-Video من إطار بداية معتمد بدل Ingredients وحدها.
 8. **فحص هوية ثلاثي**: قارن الوجه والشعر والعمر في أول ووسط وآخر إطار بمرجع الهوية. أي تغيّر = رفض وإعادة، لا قبول مع ملاحظة.
 9. **تغيير واحد عند الإعادة**: قوِّ جملة القفل أو قلّل الازدحام أو بدّل زاوية الكاميرا — واحد فقط، وسجّل ما نجح.
+
+### Prop & Device Reference Sheets — الأجهزة والأدوات لها Character Sheet مثل الأشخاص
+
+People are not the only identity that drifts. Any recurring device, tool, or prop — a water cooler, car, phone, lunchbox, coffee cart, desk, or bag — will change shape, colour, and proportions between scenes if it is described in text alone. Treat it exactly like a recurring character:
+
+1. **Make its reference sheet before production**, not during it: front view, three-quarter view, and side view of the same single object in a row, on a plain light background, even lighting, no people, no readable text, no logos, no numbers, no brand marks.
+2. **Approve the sheet once**, then reuse that exact file. Do not regenerate a "similar" prop for the next scene; a new sheet is a new identity.
+3. **Attach it alongside the character references** in every generation where the prop appears, and name it in the prompt as a reference to match: e.g. `the water cooler exactly as in the cooler reference`. Character references lock faces; the prop sheet locks the object.
+4. **Lock shape and colours in words too**: repeat the same short description verbatim (form, main colours, key parts) and add a negative for the wrong variant you have already seen, just as with clothing.
+5. **Keep it identical across scenes**: same shape, same colours, same size relative to the characters. Check it in the first/middle/last frame identity check — a prop that morphs is a failed clip, same as a face that drifts.
+6. **If the platform limits reference images**, combine the needed characters and prop into one combined reference sheet rather than dropping the prop reference or generating text-only.
+7. **One prop, one sheet**: if two similar props appear (two cars, two bags), give each its own sheet and distinct colours, or the model will merge them.
+
+Observation (generic example): an office water-cooler scene generated from character references only produced a cooler that did not match from take to take. After a three-view cooler reference sheet (front / three-quarter / side, plain background, no text or logos) was approved and attached alongside the two character references, the regenerated scene kept the cooler identical to the sheet and the take was approved. Rule learned: recurring devices and tools get a character-sheet style reference, same as people.
 
 ### حدود صادقة يجب أن يعرفها المستخدم
 
